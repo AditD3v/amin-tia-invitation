@@ -330,9 +330,12 @@ export const wedding = {
     description:
       "Doa restu Anda merupakan hadiah terindah bagi kami. Bagi yang ingin berbagi tanda kasih, dapat melalui rekening berikut:",
 
-    address: "",
+    // Alamat pengiriman kado
+    address:
+      "Astra Ksetra, RT 001/RW 002, Kecamatan Menggala, Kabupaten Tulang Bawang.",
 
-    showAddress: false,
+    // Aktifkan alamat pengiriman kado
+    showAddress: true,
 
     defaultExpanded: false,
   },
